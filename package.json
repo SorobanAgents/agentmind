@@ -1,0 +1,37 @@
+{
+  "name": "@sorobanagents/agentmind",
+  "version": "1.0.0",
+  "description": "Decentralized Synaptic Reflex Graph & Shared Cognitive Memory Layer for Autonomous AI Agents on Stellar & Soroban",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "agentmind": "./dist/cli/agentmind-cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/agentmind-cli.js",
+    "reflex": "node dist/cli/agentmind-cli.js reflex"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SorobanAgents/agentmind.git"
+  },
+  "keywords": [
+    "stellar",
+    "soroban",
+    "ai-agents",
+    "collective-memory",
+    "synaptic-reflex",
+    "hive-mind",
+    "vector-search"
+  ],
+  "author": "SorobanAgents <sparkysolutions10@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
