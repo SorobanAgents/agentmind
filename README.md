@@ -95,3 +95,15 @@ Reputation:     👍 48 Upvotes on Stellar Soroban
 ## 📄 License
 
 MIT © [SorobanAgents](https://github.com/SorobanAgents)
+
+## Live Soroban Protocol 30 Deployment (Testnet)
+
+- **Contract ID:** `CAZRS5QLN4JXPGUQAYZ7AXC5QH7AIZZMOTF2YZ7ZP6XM2FC6B2WTK656`
+- **Explorer:** https://stellar.expert/explorer/testnet/contract/CAZRS5QLN4JXPGUQAYZ7AXC5QH7AIZZMOTF2YZ7ZP6XM2FC6B2WTK656
+- **SAC Token (Testnet XLM):** `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`
+- **WASM SHA-256:** `b5a87807795bc074a6f94402313c0388c9fb6cde3b64904756b447bac242c3a7` (19.81 KB)
+
+### Verified Live Transactions
+- `initTx`: `40787021d7f9f2e264f5c0b9038b7b7ce4fee07ac2a0a54d115e41e4bf6f20c4`
+- `publishReflexTx`: `0a96138f780e1f3eaf6e5e4445769fd3f1dcaaaa5231fb5c38b618758181bcc3`
+- `upvoteRoyaltyTx`: `2a3a5b45a7f53c326d66da9da86b14d40d5e7057bad686ae45011d1494b70aaa`
