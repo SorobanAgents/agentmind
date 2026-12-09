@@ -10,7 +10,8 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/cli/agentmind-cli.js",
-    "reflex": "node dist/cli/agentmind-cli.js reflex"
+    "reflex": "node dist/cli/agentmind-cli.js reflex",
+    "test": "node --test test/*.test.js"
   },
   "repository": {
     "type": "git",
